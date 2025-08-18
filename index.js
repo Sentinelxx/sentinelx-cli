@@ -338,3 +338,10 @@ if (process.argv.length <= 2) {
 }
 
 program.parse();
+
+export {
+  generateAudit,
+  auditContract,
+  extractVulnerabilities,
+  displayVulnerabilities
+};
